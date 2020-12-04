@@ -16,7 +16,7 @@ While the great [Donald Knuth](https://en.wikipedia.org/wiki/Donald_Knuth) has f
 
 ## Performance in Connect Four
 
-For pedagogic purposes, we're going to skip to step 6 for now, and then later return to step 4.
+For pedagogic purposes, we're going to start with step 6 for now, and then later return to step 4.
 
 One of the core functions for any Connect Four agent is the one that checks if there are four pieces of the same type connected in a line (we've been calling it `connected_four`). Depending on your implementation of minimax you may have to call this function thousands of times per move, and as such, it is worth considering its performance. Nevertheless, one should first write for readability/maintainability.
 
